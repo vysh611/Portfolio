@@ -2,11 +2,7 @@
   "name": "Gandla Vyshnavi",
   "role": "Data Analyst",
   "location": "Ballari, Karnataka",
-<<<<<<< HEAD
   "email": "gvyshnavi911@gmail.com",
-=======
-  "email": "gvyshnavi611@gmail.com",
->>>>>>> f60439997327d33fc37503289a53935dcc7a9cfe
   "github": "https://github.com/vysh611",
   "linkedin": "https://www.linkedin.com/in/gandla-vyshnavi",
   "objective": "Aspiring data analyst with a solid foundation in data analysis, finance, statistics, and data visualization. Proficient in Apache Spark, Power BI, Excel, SQL, and Python libraries with strong experience in cleaning and transforming messy datasets. Motivated to extract actionable insights and support data-driven decision-making to drive measurable business impact.",
@@ -31,7 +27,6 @@
       "group": "Machine Learning",
       "items": ["YOLOv8", "EDA", "Data Preprocessing", "Statistics"]
     }
-<<<<<<< HEAD
   ],
   "certifications": [
     {
@@ -42,8 +37,6 @@
       "date": "2026-07",
       "url": "https://learn.microsoft.com/api/credentials/share/en-gb/GandlaVyshnavi-3632/905F9BB883832ECC?sharingId=14F472DF291EEF3D"
     }
-=======
->>>>>>> f60439997327d33fc37503289a53935dcc7a9cfe
   ]
 }
 
