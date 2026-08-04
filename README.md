@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Gandla Vyshnavi — Data Analyst Portfolio
 
 Static portfolio site for **Gandla Vyshnavi**, focused on data analytics roles (Power BI, SQL, Python, Spark, EDA, dashboards).
@@ -167,3 +168,6 @@ For updates (new projects, text changes, etc.):
 
 No build tools or command-line git required.
 
+=======
+# portfolio
+>>>>>>> f60439997327d33fc37503289a53935dcc7a9cfe
